@@ -1,16 +1,34 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Free Fire Cheats Store</title>
-  <script type="module" crossorigin src="/Harly-Regedit/assets/index-BS5YK1Az.js"></script>
-  <link rel="stylesheet" crossorigin href="/Harly-Regedit/assets/index-DAD_tHkd.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4f0">
+  <title>WinKeys — shortcuts worth remembering</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-  <div id="root"></div>
+  <header class="masthead">
+    <a class="brand" href="#"><span class="brand-icon">W</span><span>WinKeys<small>THE SHORTCUT INDEX</small></span></a>
+    <p>A little less reaching for the mouse.</p>
+  </header>
+  <main>
+    <section class="hero">
+      <div><p class="eyebrow">WINDOWS KEYBOARD REFERENCE</p><h1>Work in a<br><em>better rhythm.</em></h1><p class="intro">Find the shortcut, learn it once, keep it close.</p></div>
+      <div class="key-art" aria-hidden="true"><kbd>⊞</kbd><span>+</span><kbd>?</kbd></div>
+    </section>
+    <section class="library" aria-label="Keyboard shortcut library">
+      <div class="toolbar">
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search a shortcut or action…" autocomplete="off"><kbd> / </kbd></label>
+        <button id="favorites-toggle" class="text-button" type="button" aria-pressed="false">☆ <span>Favorites</span></button>
+      </div>
+      <nav id="categories" class="categories" aria-label="Shortcut categories"></nav>
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+      <div id="shortcut-list" class="shortcut-list"></div>
+      <p id="empty" class="empty" hidden>No shortcuts match. Try a different search.</p>
+    </section>
+  </main>
+  <footer><span>Shortcut behavior can vary by Windows version and app.</span><span>Your favorites stay in this browser.</span></footer>
 </body>
-
 </html>
